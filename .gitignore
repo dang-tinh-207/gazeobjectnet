@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.mp4
+# clone rieng theo README, khong day len
+GlassesViewer/
+predicting-human-gaze-beyond-pixels/
